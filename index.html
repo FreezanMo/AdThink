@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdThink - Ads Powered by Adaptive AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            @apply bg-gradient-to-br from-blue-950 to-slate-950 text-white;
+        }
+
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            background-image: linear-gradient(90deg, #6366f1, #a855f7);
+        }
+
+        .cta-button {
+            @apply px-8 py-4 rounded-full font-bold transition-transform transform hover:scale-105;
+        }
+
+        .primary-cta {
+            @apply bg-white text-slate-900 shadow-lg;
+        }
+
+        .secondary-cta {
+            @apply border-2 border-white text-white bg-transparent;
+        }
+
+        .feature-card {
+            @apply bg-slate-900 p-8 rounded-2xl shadow-xl flex flex-col items-center text-center;
+        }
+
+        .feature-icon {
+            @apply text-5xl mb-4 text-purple-400;
+        }
+
+        .testimonial-card {
+            @apply bg-slate-900 p-8 rounded-2xl shadow-xl;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" xintegrity="sha512-P3a5Uq9sO/2d9F1F0v8jM6z1n7VfWl1o3pL6D9Q1u5D7Xj3Zz3E3r8z+6y/Q2tA5vQ+A2Nl4i3+2u6zO+Q2nQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="bg-gradient-to-br from-blue-950 to-slate-950 text-white leading-relaxed">
+
+    <!-- Navbar -->
+    <header class="py-6 px-4 md:px-8 sticky top-0 bg-slate-900 bg-opacity-90 backdrop-blur-sm z-50">
+        <nav class="container mx-auto flex justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center space-x-2">
+                <img src="https://placehold.co/40x40/6366f1/FFFFFF?text=A" class="w-10 h-10" alt="AdThink Logo">
+                <span class="text-2xl font-bold">AdThink</span>
+            </div>
+            <!-- Nav links - hidden on mobile, shown on desktop -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#features" class="hover:text-purple-400 transition">Features</a>
+                <a href="#pricing" class="hover:text-purple-400 transition">Pricing</a>
+                <a href="#about" class="hover:text-purple-400 transition">About</a>
+                <a href="#contact" class="hover:text-purple-400 transition">Contact</a>
+            </div>
+            <!-- CTA Button - hidden on mobile, shown on desktop -->
+            <a href="#trial" class="hidden md:block bg-purple-600 text-white px-6 py-2 rounded-full font-medium hover:bg-purple-700 transition">Start Free Trial</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="min-h-[calc(100vh-80px)] flex items-center justify-center text-center p-4 md:p-8">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                    <span class="gradient-text">From Static to Alive</span> — Ads Powered by the World’s First Adaptive AI
+                </h1>
+                <p class="text-lg md:text-xl text-slate-400 mb-8">
+                    AdThink transforms every ad into a living, breathing experience. Dynamic. Context-aware. Audience-personalized in real time.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4">
+                    <a href="#" class="cta-button primary-cta">
+                        👉 Start Free 14-Day Trial
+                    </a>
+                    <a href="#how-it-works" class="cta-button secondary-cta">
+                        👉 See How It Works
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why AdThink Section -->
+        <section class="py-20 px-4 md:px-8 bg-slate-900">
+            <div class="container mx-auto max-w-4xl text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">📉 Static Ads Don’t Cut It Anymore</h2>
+                <p class="text-lg text-slate-400 mb-8">
+                    Audiences scroll fast. Attention spans are shorter than ever. Static ads feel stale, irrelevant, and ignored.
+                </p>
+                <p class="text-xl md:text-2xl font-semibold text-purple-400">
+                    AdThink introduces the Live Ad Personalizer™ — the world’s first AI-powered adaptive ad engine. Ads that don’t just display… but evolve in real time with your audience.
+                </p>
+            </div>
+        </section>
+
+        <!-- Core Features Section -->
+        <section id="features" class="py-20 px-4 md:px-8">
+            <div class="container mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">⚡ What Makes AdThink Different?</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-bullseye feature-icon"></i>
+                        <h3 class="text-xl font-bold mb-2">Dynamic Creative Adaptation</h3>
+                        <p class="text-slate-400">Headlines, images, and CTAs morph per viewer persona & real-time context.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-brain feature-icon"></i>
+                        <h3 class="text-xl font-bold mb-2">Emotion & Scroll-Aware Delivery</h3>
+                        <p class="text-slate-400">Reads cues like scroll speed, dwell time, and even user sentiment.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-shuffle feature-icon"></i>
+                        <h3 class="text-xl font-bold mb-2">Live Funnel Personalization</h3>
+                        <p class="text-slate-400">Ads → Landing pages → Offers — everything reshapes per visitor journey.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-chart-line feature-icon"></i>
+                        <h3 class="text-xl font-bold mb-2">Smart Spend Optimization</h3>
+                        <p class="text-slate-400">AI reallocates budget automatically to top performers. No wasted ad dollars.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-lightbulb feature-icon"></i>
+                        <h3 class="text-xl font-bold mb-2">Creative Foundry</h3>
+                        <p class="text-slate-400">Generates endless ad variants, scores them live, and retires losers.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-comment-dots feature-icon"></i>
+                        <h3 class="text-xl font-bold mb-2">Conversational Ads</h3>
+                        <p class="text-slate-400">Engage users instantly with in-ad mini-chats that qualify leads.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-shield-halved feature-icon"></i>
+                        <h3 class="text-xl font-bold mb-2">Competitor Counter Plays</h3>
+                        <p class="text-slate-400">Defend & attack automatically with cultural and competitor-aware adjustments.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fa-solid fa-handshake feature-icon"></i>
+                        <h3 class="text-xl font-bold mb-2">Sales Bridge Live</h3>
+                        <p class="text-slate-400">When a lead clicks → your sales team gets intent data + AI-scripted opener.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-20 px-4 md:px-8 bg-slate-900">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">💡 Predictable Growth Plans</h2>
+                <p class="text-lg text-slate-400 mb-8">AdThink adapts as you grow — from creator to enterprise.</p>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                    <!-- Creator Plan -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Creator</h3>
+                            <p class="text-slate-400 mb-4">Core Value: The essentials to create and launch high-impact ads quickly.</p>
+                            <div class="text-4xl font-bold mb-1">$29<span class="text-lg font-normal">/mo</span></div>
+                            <p class="text-xs text-slate-500 mb-4">$290/yr (2 months free)</p>
+                            <ul class="text-left text-sm space-y-2 mb-6 text-slate-300">
+                                <li>✔ 3 Active Campaigns</li>
+                                <li>✔ 20 AI Ad Generations / month</li>
+                                <li>✔ Basic Performance Analytics</li>
+                                <li>✔ Community & Email Support</li>
+                            </ul>
+                        </div>
+                        <a href="#trial" class="cta-button primary-cta w-full text-center">Start Free Trial</a>
+                    </div>
+                    <!-- Startup Plan -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Startup</h3>
+                            <p class="text-slate-400 mb-4">Core Value: Powerful tools for optimizing ad spend and finding winning creatives.</p>
+                            <div class="text-4xl font-bold mb-1">$99<span class="text-lg font-normal">/mo</span></div>
+                            <p class="text-xs text-slate-500 mb-4">$990/yr (2 months free)</p>
+                            <ul class="text-left text-sm space-y-2 mb-6 text-slate-300">
+                                <li>✔ 10 Active Campaigns</li>
+                                <li>✔ 100 AI Ad Generations / month</li>
+                                <li>✔ A/B Testing Engine</li>
+                                <li>✔ Advanced Analytics Suite</li>
+                                <li>✔ Priority Email Support</li>
+                            </ul>
+                        </div>
+                        <a href="#trial" class="cta-button primary-cta w-full text-center">Start Free Trial</a>
+                    </div>
+                    <!-- Business Plan -->
+                    <div class="bg-purple-600 p-8 rounded-2xl shadow-xl flex flex-col justify-between text-white">
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-2xl font-bold">Business</h3>
+                                <span class="text-xs font-semibold px-2 py-1 bg-white text-purple-600 rounded-full">MOST POPULAR</span>
+                            </div>
+                            <p class="text-purple-200 mb-4">Core Value: Everything needed to scale ad operations and collaborate as a team.</p>
+                            <div class="text-4xl font-bold mb-1">$249<span class="text-lg font-normal">/mo</span></div>
+                            <p class="text-xs text-purple-200 mb-4">$2,490/yr (2 months free)</p>
+                            <ul class="text-left text-sm space-y-2 mb-6 text-purple-100">
+                                <li>✔ 50 Active Campaigns</li>
+                                <li>✔ Unlimited AI Ad Generations</li>
+                                <li>✔ Team Collaboration (Up to 5 Users)</li>
+                                <li>✔ API Access for custom integrations</li>
+                                <li>✔ Dedicated Account Manager</li>
+                            </ul>
+                        </div>
+                        <a href="#trial" class="cta-button bg-white text-purple-600 w-full text-center">Start Free Trial</a>
+                    </div>
+                    <!-- Enterprise Plan -->
+                    <div class="bg-slate-800 p-8 rounded-2xl shadow-xl flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-2xl font-bold mb-2">Enterprise</h3>
+                            <p class="text-slate-400 mb-4">Core Value: Unlimited power, premium security, and dedicated support for large-scale operations.</p>
+                            <div class="text-4xl font-bold mb-1">$999<span class="text-lg font-normal">/mo</span></div>
+                            <p class="text-xs text-slate-500 mb-4">$9,990/yr (2 months free)</p>
+                            <ul class="text-left text-sm space-y-2 mb-6 text-slate-300">
+                                <li>✔ Everything in Business, plus:</li>
+                                <li>✔ Unlimited Active Campaigns & Users</li>
+                                <li>✔ Advanced Security & Compliance (SSO)</li>
+                                <li>✔ Service Level Agreements (SLAs)</li>
+                                <li>✔ 24/7 Premium Support</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" class="cta-button primary-cta w-full text-center">Contact Us</a>
+                    </div>
+                </div>
+                <p class="text-lg text-slate-400">All plans start with a 14-day free trial.</p>
+                <a href="#trial" class="cta-button primary-cta mt-8 inline-block">
+                    👉 Start Free Trial Today
+                </a>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-20 px-4 md:px-8">
+            <div class="container mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">📢 Trusted by Innovators</h2>
+                <p class="text-lg text-slate-400 text-center mb-12">
+                    Marketers, startups, and enterprises worldwide use AdThink to cut ad waste and unlock growth.
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="testimonial-card">
+                        <p class="text-xl font-semibold italic mb-4">"AdThink completely changed our approach to ad campaigns. We saw a 3x increase in conversion rates in the first month."</p>
+                        <p class="font-bold">- Jane Doe, Marketing Director</p>
+                        <p class="text-sm text-slate-400">TechCorp Solutions</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="text-xl font-semibold italic mb-4">"The Live Ad Personalizer™ is a game changer. Our ads feel so much more relevant and engaging to our audience."</p>
+                        <p class="font-bold">- John Smith, Founder</p>
+                        <p class="text-sm text-slate-400">Innovate LLC</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="text-xl font-semibold italic mb-4">"The AI-powered optimization saves us so much time and money. It's like having a team of experts working 24/7."</p>
+                        <p class="font-bold">- Emily Chen, Head of Growth</p>
+                        <p class="text-sm text-slate-400">Global Ventures</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="py-20 px-4 md:px-8 bg-slate-900">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-12">⚙️ How AdThink Works</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-6 rounded-xl flex flex-col items-center">
+                        <i class="fa-solid fa-plug text-6xl text-purple-400 mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-2">Connect</h3>
+                        <p class="text-slate-400">Integrate with your ad platforms in one click.</p>
+                    </div>
+                    <div class="p-6 rounded-xl flex flex-col items-center">
+                        <i class="fa-solid fa-wand-magic-sparkles text-6xl text-purple-400 mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-2">Personalize</h3>
+                        <p class="text-slate-400">Let AI shape campaigns live, per audience.</p>
+                    </div>
+                    <div class="p-6 rounded-xl flex flex-col items-center">
+                        <i class="fa-solid fa-rocket text-6xl text-purple-400 mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-2">Scale</h3>
+                        <p class="text-slate-400">Optimize budgets & creatives automatically for growth.</p>
+                    </div>
+                </div>
+                <a href="#" class="cta-button primary-cta mt-12 inline-block">
+                    See a Demo
+                </a>
+            </div>
+        </section>
+
+        <!-- Security & Compliance Section -->
+        <section id="security" class="py-20 px-4 md:px-8">
+            <div class="container mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">🔒 Enterprise-Grade Security</h2>
+                <p class="text-lg text-slate-400 mb-8 max-w-2xl mx-auto">
+                    AdThink is built for global scale with top-tier compliance:
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 text-sm font-semibold text-slate-400">
+                    <span class="bg-slate-800 px-4 py-2 rounded-full">GDPR, CCPA, ISO-ready</span>
+                    <span class="bg-slate-800 px-4 py-2 rounded-full">Data encryption in transit & at rest</span>
+                    <span class="bg-slate-800 px-4 py-2 rounded-full">Secure SSO & MFA</span>
+                    <span class="bg-slate-800 px-4 py-2 rounded-full">Privacy-first AI pipelines</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 px-4 md:px-8 bg-slate-900">
+            <div class="container mx-auto max-w-4xl text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">🌍 Our Mission</h2>
+                <p class="text-lg text-slate-400">
+                    At AdThink, we believe advertising should think for itself. Our mission is simple: empower creators, startups, and enterprises with AI that adapts, learns, and evolves in real time.
+                </p>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="contact" class="py-20 px-4 md:px-8 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">🚀 Ready to Make Your Ads Think?</h2>
+                <p class="text-lg md:text-xl text-slate-400 mb-8">
+                    Stop wasting dollars on static ads. Start scaling with AI that adapts as fast as your audience does.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4">
+                    <a href="#" class="cta-button primary-cta">
+                        👉 Start Free 14-Day Trial
+                    </a>
+                    <a href="#" class="cta-button secondary-cta">
+                        👉 Book a Demo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 py-12 px-4 md:px-8 text-center text-sm text-slate-400 border-t border-slate-700">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div class="flex flex-col space-y-2">
+                    <h4 class="font-bold text-white mb-2">Product</h4>
+                    <a href="#" class="hover:text-white transition">Features</a>
+                    <a href="#" class="hover:text-white transition">Pricing</a>
+                    <a href="#" class="hover:text-white transition">Docs/API</a>
+                </div>
+                <div class="flex flex-col space-y-2">
+                    <h4 class="font-bold text-white mb-2">Company</h4>
+                    <a href="#" class="hover:text-white transition">About Us</a>
+                    <a href="#" class="hover:text-white transition">Careers</a>
+                    <a href="#" class="hover:text-white transition">Support</a>
+                </div>
+                <div class="flex flex-col space-y-2">
+                    <h4 class="font-bold text-white mb-2">Legal</h4>
+                    <a href="#" class="hover:text-white transition">Privacy & Security</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="hover:text-white transition"><i class="fab fa-linkedin-in text-2xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-twitter text-2xl"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-youtube text-2xl"></i></a>
+            </div>
+            <p>&copy; 2025 AdThink. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
